@@ -1,0 +1,6 @@
+{
+  "name": "Flight56",
+  "description": "FLIGHT56 — Independent arcade flying gaming platform with 20 modes, HoloSpace worlds, Custom Audio Studio, Level Creator, Replay Studio, and SG DataVault by Sohom Giri.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
